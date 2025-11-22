@@ -9,8 +9,6 @@
     "lint": "eslint"
   },
   "dependencies": {
-    "@bryntum/gantt": "npm:@bryntum/gantt-trial@^6.3.4",
-    "@bryntum/gantt-react": "^6.3.4",
     "@syncfusion/ej2-base": "^31.2.12",
     "@syncfusion/ej2-react-buttons": "^31.2.12",
     "@syncfusion/ej2-react-gantt": "^31.2.12",
