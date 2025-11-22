@@ -29,6 +29,6 @@
     ".next/types/**/*.ts",
     ".next/dev/types/**/*.ts",
     "**/*.mts"
-  ],
+, "app/api/update-task/route.js", "app/layout.tsx", "app/SyncfusionProvider.jsx", "components/GanttWrapper.jsx"  ],
   "exclude": ["node_modules"]
 }

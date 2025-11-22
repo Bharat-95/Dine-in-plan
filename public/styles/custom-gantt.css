@@ -1,0 +1,206 @@
+/* Root */
+.cg-root {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "SF Pro Text",
+    sans-serif;
+  color: #111827;
+}
+
+/* Toolbar (light) */
+.cg-toolbar-lite {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 6px 10px;
+  border: 1px solid #e5e7eb;
+  border-radius: 6px 6px 0 0;
+  background: #f9fafb;
+}
+
+.cg-toolbar-title {
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.cg-toolbar-btn {
+  border: none;
+  background: #2563eb;
+  color: #ffffff;
+  font-size: 11px;
+  border-radius: 999px;
+  padding: 4px 10px;
+  cursor: pointer;
+}
+
+/* Main body: single scroll container */
+.cg-body {
+  border: 1px solid #e5e7eb;
+  border-top: none;
+  border-radius: 0 0 6px 6px;
+  overflow: auto;
+}
+
+/* Header row */
+.cg-header-row {
+  display: flex;
+  position: sticky;
+  top: 0;
+  z-index: 5;
+  background: #f9fafb;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+/* Left header: ID | Task | Start | Dur | Progr */
+.cg-left-header-row,
+.cg-left-row {
+  display: grid;
+  grid-template-columns: 60px minmax(260px, 350px) 110px 80px 70px;
+  align-items: center;
+}
+
+.cg-left-header-row {
+  font-size: 11px;
+  font-weight: 600;
+  padding: 6px 8px;
+  border-right: 1px solid #e5e7eb;
+  background: #f3f4f6;
+}
+
+.cg-right-header {
+  border-left: 1px solid #e5e7eb;
+  font-size: 11px;
+}
+
+/* Week & day headers */
+.cg-weeks {
+  display: flex;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.cg-week {
+  text-align: center;
+  padding: 4px 0;
+  background: #e5f0ff;
+  border-right: 1px solid #e5e7eb;
+  font-weight: 500;
+}
+
+.cg-days {
+  display: flex;
+}
+
+.cg-day {
+  text-align: center;
+  border-right: 1px solid #f3f4f6;
+  border-bottom: 1px solid #e5e7eb;
+  padding: 2px 0;
+  font-size: 11px;
+  color: #4b5563;
+}
+
+.cg-day.today {
+  background: #eff6ff;
+}
+
+/* Rows */
+.cg-rows {
+  font-size: 12px;
+}
+
+.cg-row {
+  display: flex;
+  border-bottom: 1px solid #f3f4f6;
+}
+
+.cg-row:nth-child(odd) .cg-left-row {
+  background: #f9fafb;
+}
+
+/* Left row cells */
+.cg-left-row {
+  position: sticky;
+  left: 0;
+  z-index: 3;
+  background: inherit;
+  padding: 4px 8px;
+  border-right: 1px solid #e5e7eb;
+}
+
+.cg-col-id,
+.cg-col-task,
+.cg-col-start,
+.cg-col-duration,
+.cg-col-progress {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.cg-task-cell {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+/* Collapse button */
+.cg-collapse {
+  border: none;
+  background: transparent;
+  padding: 0;
+  font-size: 11px;
+  cursor: pointer;
+}
+
+/* Text hierarchy */
+.cg-text-module {
+  font-weight: 600;
+}
+
+.cg-text-screen {
+  font-weight: 500;
+}
+
+.cg-text-feature {
+  font-weight: 400;
+}
+
+/* Right rows */
+.cg-right-row {
+  position: relative;
+}
+
+.cg-grid-cells {
+  display: flex;
+}
+
+.cg-cell {
+  border-right: 1px solid #f3f4f6;
+  height: 32px;
+}
+
+/* Bars */
+.cg-bar-wrap {
+  position: absolute;
+  top: 6px;
+  height: 20px;
+}
+
+.cg-bar {
+  height: 100%;
+  border-radius: 10px;
+  box-shadow: 0 1px 3px rgba(15, 23, 42, 0.25);
+}
+
+.cg-bar-feature {
+  background: #3b82f6;
+}
+
+.cg-bar-summary {
+  background: #9ca3af;
+}
+
+/* Loading */
+.cg-loading {
+  padding: 40px;
+  text-align: center;
+  font-size: 14px;
+}

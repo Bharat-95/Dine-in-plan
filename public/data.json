@@ -1,0 +1,1200 @@
+{
+  "Gantt + Tasks": [
+    {
+      "Unnamed: 0": "Module",
+      "Unnamed: 1": "Screen",
+      "Unnamed: 2": "Feature",
+      "Unnamed: 3": "Start",
+      "Unnamed: 4": "End",
+      "Unnamed: 5": "Status",
+      "Unnamed: 6": "Developer Comments ",
+      "Unnamed: 7": "Client Comments",
+      "Status": "Not Completed",
+      "Developer Comments": "",
+      "Client Comments": ""
+    },
+    {
+      "Unnamed: 0": "Onboarding/Auth",
+      "Unnamed: 1": "Login ",
+      "Unnamed: 2": "Options: Email/Password, Social (Google/Facebook/Apple)",
+      "Unnamed: 3": "2025-11-23 00:00:00",
+      "Unnamed: 4": "2025-11-23 00:00:00",
+      "Unnamed: 5": "Completed",
+      "Unnamed: 6": "",
+      "Unnamed: 7": ""
+    },
+    {
+      "Unnamed: 0": "Onboarding/Auth",
+      "Unnamed: 1": "Sign Up",
+      "Unnamed: 2": "Options: Email/Password, Social (Google/Facebook/Apple)",
+      "Unnamed: 3": "2025-11-23 00:00:00",
+      "Unnamed: 4": "2025-11-23 00:00:00",
+      "Unnamed: 5": "Not Started",
+      "Unnamed: 6": "",
+      "Unnamed: 7": "",
+      "Status": "Completed",
+      "Developer Comments": "",
+      "Client Comments": ""
+    },
+    {
+      "Unnamed: 0": "Onboarding/Auth",
+      "Unnamed: 1": "Password reset",
+      "Unnamed: 2": "Options: Email/Password, Social (Google/Facebook/Apple)",
+      "Unnamed: 3": "2025-11-23 00:00:00",
+      "Unnamed: 4": "2025-11-23 00:00:00",
+      "Unnamed: 5": "Not Started",
+      "Unnamed: 6": "",
+      "Unnamed: 7": ""
+    },
+    {
+      "Unnamed: 0": "Onboarding/Auth",
+      "Unnamed: 1": "",
+      "Unnamed: 2": "User should be able to discover everything without login as well. Only when he actually wants to effectuate a discount, should he be prompted to login.",
+      "Unnamed: 3": "2025-11-23 00:00:00",
+      "Unnamed: 4": "2025-11-23 00:00:00",
+      "Unnamed: 5": "Not Started",
+      "Unnamed: 6": "",
+      "Unnamed: 7": ""
+    },
+    {
+      "Unnamed: 0": "Membership",
+      "Unnamed: 1": "Membership Plans",
+      "Unnamed: 2": "View plan tiers (pricing, benefits, validity); Purchase via payment gateway; Promo code redemption",
+      "Unnamed: 3": "2025-11-24 00:00:00",
+      "Unnamed: 4": "2025-11-24 00:00:00",
+      "Unnamed: 5": "Not Started",
+      "Unnamed: 6": "",
+      "Unnamed: 7": ""
+    },
+    {
+      "Unnamed: 0": "Membership",
+      "Unnamed: 1": "Membership Status",
+      "Unnamed: 2": "Show active/expired; Renewal option; Benefits summary",
+      "Unnamed: 3": "2025-11-25 00:00:00",
+      "Unnamed: 4": "2025-11-25 00:00:00",
+      "Unnamed: 5": "Not Started",
+      "Unnamed: 6": "",
+      "Unnamed: 7": ""
+    },
+    {
+      "Unnamed: 0": "Membership",
+      "Unnamed: 1": "Success screen",
+      "Unnamed: 2": "",
+      "Unnamed: 3": "2025-11-26 00:00:00",
+      "Unnamed: 4": "2025-11-26 00:00:00",
+      "Unnamed: 5": "Not Started",
+      "Unnamed: 6": "",
+      "Unnamed: 7": ""
+    },
+    {
+      "Unnamed: 0": "Membership",
+      "Unnamed: 1": "Promo code redemption",
+      "Unnamed: 2": "Have a coupon",
+      "Unnamed: 3": "2025-11-24 00:00:00",
+      "Unnamed: 4": "2025-11-24 00:00:00",
+      "Unnamed: 5": "Not Started",
+      "Unnamed: 6": "",
+      "Unnamed: 7": ""
+    },
+    {
+      "Unnamed: 0": "Membership",
+      "Unnamed: 1": "Best offers for you",
+      "Unnamed: 2": "Extra 10% OFF, Get 20% of on HDFC Debit Card",
+      "Unnamed: 3": "2025-11-25 00:00:00",
+      "Unnamed: 4": "2025-11-25 00:00:00",
+      "Unnamed: 5": "Not Started",
+      "Unnamed: 6": "",
+      "Unnamed: 7": ""
+    },
+    {
+      "Unnamed: 0": "Membership",
+      "Unnamed: 1": "Corporate Promo Code Request",
+      "Unnamed: 2": "Request screen (Using corporate email), status check screen, promo code request history",
+      "Unnamed: 3": "2025-11-26 00:00:00",
+      "Unnamed: 4": "2025-11-26 00:00:00",
+      "Unnamed: 5": "Not Started",
+      "Unnamed: 6": "",
+      "Unnamed: 7": ""
+    },
+    {
+      "Unnamed: 0": "Membership",
+      "Unnamed: 1": "Membership Config",
+      "Unnamed: 2": "Create/edit/delete membership tiers (pricing, period, benefits); ",
+      "Unnamed: 3": "2025-11-24 00:00:00",
+      "Unnamed: 4": "2025-11-24 00:00:00",
+      "Unnamed: 5": "Not Started",
+      "Unnamed: 6": "",
+      "Unnamed: 7": ""
+    },
+    {
+      "Unnamed: 0": "Membership",
+      "Unnamed: 1": "Track purchases/renewals per plan",
+      "Unnamed: 2": "Grid view with filter",
+      "Unnamed: 3": "2025-11-25 00:00:00",
+      "Unnamed: 4": "2025-11-25 00:00:00",
+      "Unnamed: 5": "Not Started",
+      "Unnamed: 6": "",
+      "Unnamed: 7": ""
+    },
+    {
+      "Unnamed: 0": "Membership",
+      "Unnamed: 1": "Promo Code Approval/Reject",
+      "Unnamed: 2": "Grid View with filter",
+      "Unnamed: 3": "2025-11-26 00:00:00",
+      "Unnamed: 4": "2025-11-26 00:00:00",
+      "Unnamed: 5": "Not Started",
+      "Unnamed: 6": "",
+      "Unnamed: 7": ""
+    },
+    {
+      "Unnamed: 0": "Membership",
+      "Unnamed: 1": "Promo Code Approval/Reject",
+      "Unnamed: 2": "Approval/Reject screen with expiry date",
+      "Unnamed: 3": "2025-11-24 00:00:00",
+      "Unnamed: 4": "2025-11-24 00:00:00",
+      "Unnamed: 5": "Not Started",
+      "Unnamed: 6": "",
+      "Unnamed: 7": ""
+    },
+    {
+      "Unnamed: 0": "Membership",
+      "Unnamed: 1": "Promo Code Approval/Reject",
+      "Unnamed: 2": "Rules for promo code - all from same company or single, etc",
+      "Unnamed: 3": "2025-11-25 00:00:00",
+      "Unnamed: 4": "2025-11-25 00:00:00",
+      "Unnamed: 5": "Not Started",
+      "Unnamed: 6": "",
+      "Unnamed: 7": ""
+    },
+    {
+      "Unnamed: 0": "Profile",
+      "Unnamed: 1": "User Profile",
+      "Unnamed: 2": "Edit personal info; - no saving of cards required. There can be multiple payment methods as per country including cards, instant payment (like juice, myt etc.) - these should be available in the payment API/SDK.",
+      "Unnamed: 3": "2025-11-27 00:00:00",
+      "Unnamed: 4": "2025-11-27 00:00:00",
+      "Unnamed: 5": "Not Started",
+      "Unnamed: 6": "",
+      "Unnamed: 7": ""
+    },
+    {
+      "Unnamed: 0": "Profile",
+      "Unnamed: 1": "Dining booking history",
+      "Unnamed: 2": "Filterable by date, dining name",
+      "Unnamed: 3": "2025-11-28 00:00:00",
+      "Unnamed: 4": "2025-11-28 00:00:00",
+      "Unnamed: 5": "Not Started",
+      "Unnamed: 6": "",
+      "Unnamed: 7": ""
+    },
+    {
+      "Unnamed: 0": "Profile",
+      "Unnamed: 1": "Store Order history",
+      "Unnamed: 2": "Filterable by date, store name",
+      "Unnamed: 3": "2025-11-29 00:00:00",
+      "Unnamed: 4": "2025-11-29 00:00:00",
+      "Unnamed: 5": "Not Started",
+      "Unnamed: 6": "",
+      "Unnamed: 7": ""
+    },
+    {
+      "Unnamed: 0": "Profile",
+      "Unnamed: 1": "View payment history",
+      "Unnamed: 2": "Dineout, Stores, Claim a Gift Card ",
+      "Unnamed: 3": "2025-11-27 00:00:00",
+      "Unnamed: 4": "2025-11-27 00:00:00",
+      "Unnamed: 5": "Not Started",
+      "Unnamed: 6": "",
+      "Unnamed: 7": ""
+    },
+    {
+      "Unnamed: 0": "Profile",
+      "Unnamed: 1": "",
+      "Unnamed: 2": "Payment api failed and amount return to original payment method status by gateway API",
+      "Unnamed: 3": "2025-11-28 00:00:00",
+      "Unnamed: 4": "2025-11-28 00:00:00",
+      "Unnamed: 5": "Not Started",
+      "Unnamed: 6": "",
+      "Unnamed: 7": ""
+    },
+    {
+      "Unnamed: 0": "Profile",
+      "Unnamed: 1": "My Reviews ",
+      "Unnamed: 2": "Comments and Feedbacks.",
+      "Unnamed: 3": "2025-11-29 00:00:00",
+      "Unnamed: 4": "2025-11-29 00:00:00",
+      "Unnamed: 5": "Not Started",
+      "Unnamed: 6": "",
+      "Unnamed: 7": ""
+    },
+    {
+      "Unnamed: 0": "Profile",
+      "Unnamed: 1": "Notifications",
+      "Unnamed: 2": "Booking alerts; Payment confirmations; Preferences (SMS, email, push)",
+      "Unnamed: 3": "2025-11-27 00:00:00",
+      "Unnamed: 4": "2025-11-27 00:00:00",
+      "Unnamed: 5": "Not Started",
+      "Unnamed: 6": "",
+      "Unnamed: 7": ""
+    },
+    {
+      "Unnamed: 0": "Profile",
+      "Unnamed: 1": "Payment Settings",
+      "Unnamed: 2": "Payment API integration. ",
+      "Unnamed: 3": "2025-11-28 00:00:00",
+      "Unnamed: 4": "2025-11-28 00:00:00",
+      "Unnamed: 5": "Not Started",
+      "Unnamed: 6": "",
+      "Unnamed: 7": ""
+    },
+    {
+      "Unnamed: 0": "Profile",
+      "Unnamed: 1": "Support",
+      "Unnamed: 2": "Details added in 'Support' module",
+      "Unnamed: 3": "2025-11-29 00:00:00",
+      "Unnamed: 4": "2025-11-29 00:00:00",
+      "Unnamed: 5": "Not Started",
+      "Unnamed: 6": "",
+      "Unnamed: 7": ""
+    },
+    {
+      "Unnamed: 0": "Home / Discovery",
+      "Unnamed: 1": "Dineout Home / Restaurant List",
+      "Unnamed: 2": "Select location, top search bar for both Dine Out and Stores",
+      "Unnamed: 3": "2025-11-30 00:00:00",
+      "Unnamed: 4": "2025-11-30 00:00:00",
+      "Unnamed: 5": "Not Started",
+      "Unnamed: 6": "",
+      "Unnamed: 7": ""
+    },
+    {
+      "Unnamed: 0": "Home / Discovery",
+      "Unnamed: 1": "Restaurant List",
+      "Unnamed: 2": "Search bar; Filters for Dine Out(cuisine, name), location(sub-location, actual location will be selected on top), rating, discount, price range",
+      "Unnamed: 3": "2025-12-01 00:00:00",
+      "Unnamed: 4": "2025-12-01 00:00:00",
+      "Unnamed: 5": "Not Started",
+      "Unnamed: 6": "",
+      "Unnamed: 7": ""
+    },
+    {
+      "Unnamed: 0": "Home / Discovery",
+      "Unnamed: 1": "Store List",
+      "Unnamed: 2": "Stores(Search by name), location(sub-location, actual location will be selected on top), rating, discount, price range",
+      "Unnamed: 3": "2025-11-30 00:00:00",
+      "Unnamed: 4": "2025-11-30 00:00:00",
+      "Unnamed: 5": "Not Started",
+      "Unnamed: 6": "",
+      "Unnamed: 7": ""
+    },
+    {
+      "Unnamed: 0": "Home / Discovery",
+      "Unnamed: 1": "Restaurant Details",
+      "Unnamed: 2": "Show all photos, Directions(map integration), Share, Call, Offers, Additional offers, Menu with item and price (Upload photo by category), Ratings & review \nAbout the restaurant, Cost, Cuisines, Available facilities, Location, Contact details. \n",
+      "Unnamed: 3": "2025-12-01 00:00:00",
+      "Unnamed: 4": "2025-12-01 00:00:00",
+      "Unnamed: 5": "Not Started",
+      "Unnamed: 6": "",
+      "Unnamed: 7": ""
+    },
+    {
+      "Unnamed: 0": "Home / Discovery",
+      "Unnamed: 1": "Store Details",
+      "Unnamed: 2": "Show all photos, Directions(map integration), Share, Call, Offers, Additional offers, Catalog with items and prices(Upload photo by category), Ratings & review \nAbout the store, Cost, Available facilities, Location, Contact details. \n",
+      "Unnamed: 3": "2025-11-30 00:00:00",
+      "Unnamed: 4": "2025-11-30 00:00:00",
+      "Unnamed: 5": "Not Started",
+      "Unnamed: 6": "",
+      "Unnamed: 7": ""
+    },
+    {
+      "Unnamed: 0": "Booking",
+      "Unnamed: 1": "Table Booking",
+      "Unnamed: 2": "Select party size; Date & time picker; Fix slot availability ",
+      "Unnamed: 3": "2025-12-02 00:00:00",
+      "Unnamed: 4": "2025-12-02 00:00:00",
+      "Unnamed: 5": "Not Started",
+      "Unnamed: 6": "",
+      "Unnamed: 7": ""
+    },
+    {
+      "Unnamed: 0": "Booking",
+      "Unnamed: 1": "Select time slot, Terms & Conditions",
+      "Unnamed: 2": "With fix sheet and time for Lunch(Fix time) and Dinner(Fix time)- time should be configurable for lunch/dinner",
+      "Unnamed: 3": "2025-12-03 00:00:00",
+      "Unnamed: 4": "2025-12-03 00:00:00",
+      "Unnamed: 5": "Not Started",
+      "Unnamed: 6": "",
+      "Unnamed: 7": ""
+    },
+    {
+      "Unnamed: 0": "Booking",
+      "Unnamed: 1": "Proceed to book (Only for Restaurant)",
+      "Unnamed: 2": "Before process options available Choose one dining offer to continue, pay cover charge - depending on restaurant demand (Will not be refund)",
+      "Unnamed: 3": "2025-12-02 00:00:00",
+      "Unnamed: 4": "2025-12-02 00:00:00",
+      "Unnamed: 5": "Not Started",
+      "Unnamed: 6": "",
+      "Unnamed: 7": ""
+    },
+    {
+      "Unnamed: 0": "Booking",
+      "Unnamed: 1": "Pay Bill",
+      "Unnamed: 2": "Only available in mobile view, payment api integration.",
+      "Unnamed: 3": "2025-12-03 00:00:00",
+      "Unnamed: 4": "2025-12-03 00:00:00",
+      "Unnamed: 5": "Not Started",
+      "Unnamed: 6": "",
+      "Unnamed: 7": ""
+    },
+    {
+      "Unnamed: 0": "Booking",
+      "Unnamed: 1": "Review your booking",
+      "Unnamed: 2": "Date & Time, Location, Number of guest(s), Benefits, Your details(Name, number), Terms & Conditions",
+      "Unnamed: 3": "2025-12-02 00:00:00",
+      "Unnamed: 4": "2025-12-02 00:00:00",
+      "Unnamed: 5": "Not Started",
+      "Unnamed: 6": "",
+      "Unnamed: 7": ""
+    },
+    {
+      "Unnamed: 0": "Booking",
+      "Unnamed: 1": "Mention any special requests",
+      "Unnamed: 2": "Birthday, Anniversary, Date, Others",
+      "Unnamed: 3": "2025-12-03 00:00:00",
+      "Unnamed: 4": "2025-12-03 00:00:00",
+      "Unnamed: 5": "Not Started",
+      "Unnamed: 6": "",
+      "Unnamed: 7": ""
+    },
+    {
+      "Unnamed: 0": "Booking",
+      "Unnamed: 1": "Booking Confirmation",
+      "Unnamed: 2": "Reservation summary; Add to calendar; SMS/email/push confirmation; Reminder notifications",
+      "Unnamed: 3": "2025-12-02 00:00:00",
+      "Unnamed: 4": "2025-12-02 00:00:00",
+      "Unnamed: 5": "Not Started",
+      "Unnamed: 6": "",
+      "Unnamed: 7": ""
+    },
+    {
+      "Unnamed: 0": "Bill Payment (Pay Bill - Dining + Booking Only for mobile app)",
+      "Unnamed: 1": "Input",
+      "Unnamed: 2": "Manual entry Amount",
+      "Unnamed: 3": "2025-12-04 00:00:00",
+      "Unnamed: 4": "2025-12-04 00:00:00",
+      "Unnamed: 5": "Not Started",
+      "Unnamed: 6": "",
+      "Unnamed: 7": ""
+    },
+    {
+      "Unnamed: 0": "Bill Payment (Pay Bill - Dining + Booking Only for mobile app)",
+      "Unnamed: 1": "Bill Summary / Checkout",
+      "Unnamed: 2": "Show subtotal, cover charges; Auto-apply restaurant discount; Apply bank offers; Show final payable; Select payment method (Show getting from payment API)",
+      "Unnamed: 3": "2025-12-04 00:00:00",
+      "Unnamed: 4": "2025-12-04 00:00:00",
+      "Unnamed: 5": "Not Started",
+      "Unnamed: 6": "",
+      "Unnamed: 7": ""
+    },
+    {
+      "Unnamed: 0": "Bill Payment (Pay Bill - Dining + Booking Only for mobile app)",
+      "Unnamed: 1": "Payment Success / Receipt",
+      "Unnamed: 2": "Success message; Amount paid; Itemized digital receipt; Download/Share",
+      "Unnamed: 3": "2025-12-04 00:00:00",
+      "Unnamed: 4": "2025-12-04 00:00:00",
+      "Unnamed: 5": "Not Started",
+      "Unnamed: 6": "",
+      "Unnamed: 7": ""
+    },
+    {
+      "Unnamed: 0": "Bill Payment (Pay Now- Store Only for mobile app)",
+      "Unnamed: 1": "Payment",
+      "Unnamed: 2": "Payment options (From payment gateway)",
+      "Unnamed: 3": "2025-12-05 00:00:00",
+      "Unnamed: 4": "2025-12-05 00:00:00",
+      "Unnamed: 5": "Not Started",
+      "Unnamed: 6": "",
+      "Unnamed: 7": ""
+    },
+    {
+      "Unnamed: 0": "Bill Payment (Pay Now- Store Only for mobile app)",
+      "Unnamed: 1": "Bill Summary",
+      "Unnamed: 2": "Show subtotal, Auto-apply store discount; Apply bank offers; Show final payable; Select payment method (Show getting from payment API)",
+      "Unnamed: 3": "2025-12-05 00:00:00",
+      "Unnamed: 4": "2025-12-05 00:00:00",
+      "Unnamed: 5": "Not Started",
+      "Unnamed: 6": "",
+      "Unnamed: 7": ""
+    },
+    {
+      "Unnamed: 0": "Bill Payment (Pay Now- Store Only for mobile app)",
+      "Unnamed: 1": "Payment Success / Receipt",
+      "Unnamed: 2": "Success message; Amount paid; Itemized digital receipt; Download/Share",
+      "Unnamed: 3": "2025-12-05 00:00:00",
+      "Unnamed: 4": "2025-12-05 00:00:00",
+      "Unnamed: 5": "Not Started",
+      "Unnamed: 6": "",
+      "Unnamed: 7": ""
+    },
+    {
+      "Unnamed: 0": "Post-Payment",
+      "Unnamed: 1": "Rating / Feedback",
+      "Unnamed: 2": "Rate restaurant (stars, comments); Submit feedback; Optional skip",
+      "Unnamed: 3": "2025-12-11 00:00:00",
+      "Unnamed: 4": "2025-12-11 00:00:00",
+      "Unnamed: 5": "Not Started",
+      "Unnamed: 6": "",
+      "Unnamed: 7": ""
+    },
+    {
+      "Unnamed: 0": "Support",
+      "Unnamed: 1": "Chat with us",
+      "Unnamed: 2": "",
+      "Unnamed: 3": "2025-12-12 00:00:00",
+      "Unnamed: 4": "2025-12-12 00:00:00",
+      "Unnamed: 5": "Not Started",
+      "Unnamed: 6": "",
+      "Unnamed: 7": ""
+    },
+    {
+      "Unnamed: 0": "Support",
+      "Unnamed: 1": "Terms & Conditions",
+      "Unnamed: 2": "",
+      "Unnamed: 3": "2025-12-13 00:00:00",
+      "Unnamed: 4": "2025-12-13 00:00:00",
+      "Unnamed: 5": "Not Started",
+      "Unnamed: 6": "",
+      "Unnamed: 7": ""
+    },
+    {
+      "Unnamed: 0": "Support",
+      "Unnamed: 1": "Privacy Policy",
+      "Unnamed: 2": "",
+      "Unnamed: 3": "2025-12-12 00:00:00",
+      "Unnamed: 4": "2025-12-12 00:00:00",
+      "Unnamed: 5": "Not Started",
+      "Unnamed: 6": "",
+      "Unnamed: 7": ""
+    },
+    {
+      "Unnamed: 0": "Support",
+      "Unnamed: 1": "FAQ",
+      "Unnamed: 2": "",
+      "Unnamed: 3": "2025-12-13 00:00:00",
+      "Unnamed: 4": "2025-12-13 00:00:00",
+      "Unnamed: 5": "Not Started",
+      "Unnamed: 6": "",
+      "Unnamed: 7": ""
+    },
+    {
+      "Unnamed: 0": "Support",
+      "Unnamed: 1": "Share feedback for Passbook",
+      "Unnamed: 2": "",
+      "Unnamed: 3": "2025-12-12 00:00:00",
+      "Unnamed: 4": "2025-12-12 00:00:00",
+      "Unnamed: 5": "Not Started",
+      "Unnamed: 6": "",
+      "Unnamed: 7": ""
+    },
+    {
+      "Unnamed: 0": "Account Deletion",
+      "Unnamed: 1": "",
+      "Unnamed: 2": "Account can be deleted by any Customer. \nOnce an account is deleted, it cannot be recovered.",
+      "Unnamed: 3": "2025-12-14 00:00:00",
+      "Unnamed: 4": "2025-12-14 00:00:00",
+      "Unnamed: 5": "Not Started",
+      "Unnamed: 6": "",
+      "Unnamed: 7": ""
+    },
+    {
+      "Unnamed: 0": "Account Deletion",
+      "Unnamed: 1": "",
+      "Unnamed: 2": "If a user tries to log in or register again with the same mobile number or email after deletion, the system will display the message: “Your account is inactive. Please contact support for assistance.”",
+      "Unnamed: 3": "2025-12-14 00:00:00",
+      "Unnamed: 4": "2025-12-14 00:00:00",
+      "Unnamed: 5": "Not Started",
+      "Unnamed: 6": "",
+      "Unnamed: 7": ""
+    },
+    {
+      "Unnamed: 0": "Account Deletion",
+      "Unnamed: 1": "",
+      "Unnamed: 2": "Account can be deleted by any Merchant. \nOnce an account is deleted, it cannot be recovered.",
+      "Unnamed: 3": "2025-12-14 00:00:00",
+      "Unnamed: 4": "2025-12-14 00:00:00",
+      "Unnamed: 5": "Not Started",
+      "Unnamed: 6": "",
+      "Unnamed: 7": ""
+    },
+    {
+      "Unnamed: 0": "Account Deletion",
+      "Unnamed: 1": "",
+      "Unnamed: 2": "If a Merchant tries to log in or register again with the same mobile number or email after deletion, the system will display the message: “Your account is inactive. Please contact support for assistance.”",
+      "Unnamed: 3": "2025-12-14 00:00:00",
+      "Unnamed: 4": "2025-12-14 00:00:00",
+      "Unnamed: 5": "Not Started",
+      "Unnamed: 6": "",
+      "Unnamed: 7": ""
+    },
+    {
+      "Unnamed: 0": "Account Deletion",
+      "Unnamed: 1": "",
+      "Unnamed: 2": "Super Admin can delete other Admin account. ",
+      "Unnamed: 3": "2025-12-14 00:00:00",
+      "Unnamed: 4": "2025-12-14 00:00:00",
+      "Unnamed: 5": "Not Started",
+      "Unnamed: 6": "",
+      "Unnamed: 7": ""
+    },
+    {
+      "Unnamed: 0": "Module",
+      "Unnamed: 1": "Screen",
+      "Unnamed: 2": "Feature",
+      "Unnamed: 3": "Start",
+      "Unnamed: 4": "End",
+      "Unnamed: 5": "Status",
+      "Unnamed: 6": "Developer Comments ",
+      "Unnamed: 7": "Client Comments"
+    },
+    {
+      "Unnamed: 0": "Onboarding",
+      "Unnamed: 1": "Restaurant Profile Setup",
+      "Unnamed: 2": "Upload logo, photos, menu; Enter address, cuisine, contact; Bank details for settlements",
+      "Unnamed: 3": "2025-12-14 00:00:00",
+      "Unnamed: 4": "2025-12-14 00:00:00",
+      "Unnamed: 5": "Not Started",
+      "Unnamed: 6": "",
+      "Unnamed: 7": ""
+    },
+    {
+      "Unnamed: 0": "Onboarding",
+      "Unnamed: 1": "Master Screen for Restaurant ",
+      "Unnamed: 2": "Show all photos, Directions(map integration), Share, Call, Offers, Additional offers, Menu(Upload photo by category), Ratings & review \nAbout the restaurant, Cost, Cuisines, Available facilities, Location, Contact details. \n",
+      "Unnamed: 3": "2025-12-14 00:00:00",
+      "Unnamed: 4": "2025-12-14 00:00:00",
+      "Unnamed: 5": "Not Started",
+      "Unnamed: 6": "",
+      "Unnamed: 7": ""
+    },
+    {
+      "Unnamed: 0": "Onboarding",
+      "Unnamed: 1": "Store Profile Setup",
+      "Unnamed: 2": "Upload logo, photos, menu; Enter address, cuisine, contact; Bank details for settlements",
+      "Unnamed: 3": "2025-12-14 00:00:00",
+      "Unnamed: 4": "2025-12-14 00:00:00",
+      "Unnamed: 5": "Not Started",
+      "Unnamed: 6": "",
+      "Unnamed: 7": ""
+    },
+    {
+      "Unnamed: 0": "Onboarding",
+      "Unnamed: 1": "Master Screen for Store ",
+      "Unnamed: 2": "Show all photos, Directions(map integration), Share, Call, Offers, Additional offers, Menu(Upload photo by category), Ratings & review \nAbout the store, Cost, Cuisines, Available facilities, Location, Contact details. \n",
+      "Unnamed: 3": "2025-12-14 00:00:00",
+      "Unnamed: 4": "2025-12-14 00:00:00",
+      "Unnamed: 5": "Not Started",
+      "Unnamed: 6": "",
+      "Unnamed: 7": ""
+    },
+    {
+      "Unnamed: 0": "Onboarding",
+      "Unnamed: 1": "KYC (Store and Restaurant)",
+      "Unnamed: 2": "Grid view with filter (store/restaurant should be able to upload all these things)",
+      "Unnamed: 3": "2025-12-14 00:00:00",
+      "Unnamed: 4": "2025-12-14 00:00:00",
+      "Unnamed: 5": "Not Started",
+      "Unnamed: 6": "",
+      "Unnamed: 7": ""
+    },
+    {
+      "Unnamed: 0": "Onboarding",
+      "Unnamed: 1": "",
+      "Unnamed: 2": "This will be manual check of business registration number (BRN), address proof, contract copy and marked as approved by admin",
+      "Unnamed: 3": "2025-12-14 00:00:00",
+      "Unnamed: 4": "2025-12-14 00:00:00",
+      "Unnamed: 5": "Not Started",
+      "Unnamed: 6": "",
+      "Unnamed: 7": ""
+    },
+    {
+      "Unnamed: 0": "Restaurant Setting",
+      "Unnamed: 1": "Active / InActive (Store and Restaurant)",
+      "Unnamed: 2": "Active inactive list to be appeared for searching or not",
+      "Unnamed: 3": "2025-12-14 00:00:00",
+      "Unnamed: 4": "2025-12-14 00:00:00",
+      "Unnamed: 5": "Not Started",
+      "Unnamed: 6": "",
+      "Unnamed: 7": ""
+    },
+    {
+      "Unnamed: 0": "Restaurant Setting",
+      "Unnamed: 1": "On / Off (Store and Restaurant)",
+      "Unnamed: 2": "Start and Closing time for booking, lunch and dinner fix time.",
+      "Unnamed: 3": "2025-12-14 00:00:00",
+      "Unnamed: 4": "2025-12-14 00:00:00",
+      "Unnamed: 5": "Not Started",
+      "Unnamed: 6": "",
+      "Unnamed: 7": ""
+    },
+    {
+      "Unnamed: 0": "Store Setting",
+      "Unnamed: 1": "Active / InActive (Store and Restaurant)",
+      "Unnamed: 2": "Active inactive list to be appeared for searching or not",
+      "Unnamed: 3": "2025-12-14 00:00:00",
+      "Unnamed: 4": "2025-12-14 00:00:00",
+      "Unnamed: 5": "Not Started",
+      "Unnamed: 6": "",
+      "Unnamed: 7": ""
+    },
+    {
+      "Unnamed: 0": "Store Setting",
+      "Unnamed: 1": "On / Off (Store and Restaurant)",
+      "Unnamed: 2": "Start and Closing time to place order.",
+      "Unnamed: 3": "2025-12-14 00:00:00",
+      "Unnamed: 4": "2025-12-14 00:00:00",
+      "Unnamed: 5": "Not Started",
+      "Unnamed: 6": "",
+      "Unnamed: 7": ""
+    },
+    {
+      "Unnamed: 0": "Dashboard-Restaurant",
+      "Unnamed: 1": "Merchant Dashboard",
+      "Unnamed: 2": "Overview of today’s bookings; Total payments; Quick links to offers",
+      "Unnamed: 3": "2025-12-14 00:00:00",
+      "Unnamed: 4": "2025-12-14 00:00:00",
+      "Unnamed: 5": "Not Started",
+      "Unnamed: 6": "",
+      "Unnamed: 7": ""
+    },
+    {
+      "Unnamed: 0": "Dashboard-Restaurant",
+      "Unnamed: 1": "List of Booking",
+      "Unnamed: 2": "Grid view with filter",
+      "Unnamed: 3": "2025-12-14 00:00:00",
+      "Unnamed: 4": "2025-12-14 00:00:00",
+      "Unnamed: 5": "Not Started",
+      "Unnamed: 6": "",
+      "Unnamed: 7": ""
+    },
+    {
+      "Unnamed: 0": "Dashboard-Restaurant",
+      "Unnamed: 1": "Total payments as per booking",
+      "Unnamed: 2": "Grid view with filter",
+      "Unnamed: 3": "2025-12-14 00:00:00",
+      "Unnamed: 4": "2025-12-14 00:00:00",
+      "Unnamed: 5": "Not Started",
+      "Unnamed: 6": "",
+      "Unnamed: 7": ""
+    },
+    {
+      "Unnamed: 0": "Dashboard-Restaurant",
+      "Unnamed: 1": "Active offers",
+      "Unnamed: 2": "Grid view with filter",
+      "Unnamed: 3": "2025-12-14 00:00:00",
+      "Unnamed: 4": "2025-12-14 00:00:00",
+      "Unnamed: 5": "Not Started",
+      "Unnamed: 6": "",
+      "Unnamed: 7": ""
+    },
+    {
+      "Unnamed: 0": "Dashboard-Restaurant",
+      "Unnamed: 1": "",
+      "Unnamed: 2": "Booking time, multiple discounts in horizontal cells instead of duplicate rows.",
+      "Unnamed: 3": "2025-12-14 00:00:00",
+      "Unnamed: 4": "2025-12-14 00:00:00",
+      "Unnamed: 5": "Not Started",
+      "Unnamed: 6": "",
+      "Unnamed: 7": ""
+    },
+    {
+      "Unnamed: 0": "Dashboard-Store",
+      "Unnamed: 1": "Merchant Dashboard",
+      "Unnamed: 2": "Overview of today’s order; Total payments; Quick links to offers",
+      "Unnamed: 3": "2025-12-14 00:00:00",
+      "Unnamed: 4": "2025-12-14 00:00:00",
+      "Unnamed: 5": "Not Started",
+      "Unnamed: 6": "",
+      "Unnamed: 7": ""
+    },
+    {
+      "Unnamed: 0": "Dashboard-Store",
+      "Unnamed: 1": "List of Payment completed",
+      "Unnamed: 2": "Grid view with filter",
+      "Unnamed: 3": "2025-12-14 00:00:00",
+      "Unnamed: 4": "2025-12-14 00:00:00",
+      "Unnamed: 5": "Not Started",
+      "Unnamed: 6": "",
+      "Unnamed: 7": ""
+    },
+    {
+      "Unnamed: 0": "Dashboard-Store",
+      "Unnamed: 1": "Total payments ",
+      "Unnamed: 2": "Grid view with filter",
+      "Unnamed: 3": "2025-12-14 00:00:00",
+      "Unnamed: 4": "2025-12-14 00:00:00",
+      "Unnamed: 5": "Not Started",
+      "Unnamed: 6": "",
+      "Unnamed: 7": ""
+    },
+    {
+      "Unnamed: 0": "Dashboard-Store",
+      "Unnamed: 1": "Active offers",
+      "Unnamed: 2": "Grid view with filter",
+      "Unnamed: 3": "2025-12-14 00:00:00",
+      "Unnamed: 4": "2025-12-14 00:00:00",
+      "Unnamed: 5": "Not Started",
+      "Unnamed: 6": "",
+      "Unnamed: 7": ""
+    },
+    {
+      "Unnamed: 0": "Dashboard-Store",
+      "Unnamed: 1": "",
+      "Unnamed: 2": "Booking time, multiple discounts in horizontal cells instead of duplicate rows.",
+      "Unnamed: 3": "2025-12-14 00:00:00",
+      "Unnamed: 4": "2025-12-14 00:00:00",
+      "Unnamed: 5": "Not Started",
+      "Unnamed: 6": "",
+      "Unnamed: 7": ""
+    },
+    {
+      "Unnamed: 0": "Reservation Management",
+      "Unnamed: 1": "Reservation List",
+      "Unnamed: 2": "List & calendar views; Booking details (customer, time, party size, status); Actions: Cancel, Complete",
+      "Unnamed: 3": "2025-12-14 00:00:00",
+      "Unnamed: 4": "2025-12-14 00:00:00",
+      "Unnamed: 5": "Not Started",
+      "Unnamed: 6": "",
+      "Unnamed: 7": ""
+    },
+    {
+      "Unnamed: 0": "Reservation Management",
+      "Unnamed: 1": "Reservation Manage",
+      "Unnamed: 2": "With fix sheet and time for Lunch and Dinner",
+      "Unnamed: 3": "2025-12-14 00:00:00",
+      "Unnamed: 4": "2025-12-14 00:00:00",
+      "Unnamed: 5": "Not Started",
+      "Unnamed: 6": "",
+      "Unnamed: 7": ""
+    },
+    {
+      "Unnamed: 0": "Discount/Offer Management",
+      "Unnamed: 1": "Discount List",
+      "Unnamed: 2": "Create/edit/delete discounts; Set validity (start/end times); active and inactive discounts",
+      "Unnamed: 3": "2025-12-14 00:00:00",
+      "Unnamed: 4": "2025-12-14 00:00:00",
+      "Unnamed: 5": "Not Started",
+      "Unnamed: 6": "",
+      "Unnamed: 7": ""
+    },
+    {
+      "Unnamed: 0": "Discount/Offer Management",
+      "Unnamed: 1": "Discount Manage",
+      "Unnamed: 2": "Seasonal offer, number of visit offer, flat discount up to discount.(within setinterval)",
+      "Unnamed: 3": "2025-12-14 00:00:00",
+      "Unnamed: 4": "2025-12-14 00:00:00",
+      "Unnamed: 5": "Not Started",
+      "Unnamed: 6": "",
+      "Unnamed: 7": ""
+    },
+    {
+      "Unnamed: 0": "Payment Details",
+      "Unnamed: 1": "Transaction Log",
+      "Unnamed: 2": "View list of payments with filters; Columns: Date, Customer, Bill, Discounts applied",
+      "Unnamed: 3": "2025-12-14 00:00:00",
+      "Unnamed: 4": "2025-12-14 00:00:00",
+      "Unnamed: 5": "Not Started",
+      "Unnamed: 6": "",
+      "Unnamed: 7": ""
+    },
+    {
+      "Unnamed: 0": "Reporting",
+      "Unnamed: 1": "Reports Dashboard",
+      "Unnamed: 2": "Generate/export total 4 reports ",
+      "Unnamed: 3": "2025-12-14 00:00:00",
+      "Unnamed: 4": "2025-12-14 00:00:00",
+      "Unnamed: 5": "Not Started",
+      "Unnamed: 6": "",
+      "Unnamed: 7": ""
+    },
+    {
+      "Unnamed: 0": "Reporting",
+      "Unnamed: 1": "Bookings",
+      "Unnamed: 2": "Grid view with filter",
+      "Unnamed: 3": "2025-12-14 00:00:00",
+      "Unnamed: 4": "2025-12-14 00:00:00",
+      "Unnamed: 5": "Not Started",
+      "Unnamed: 6": "",
+      "Unnamed: 7": ""
+    },
+    {
+      "Unnamed: 0": "Reporting",
+      "Unnamed: 1": "Payments",
+      "Unnamed: 2": "Grid view with filter",
+      "Unnamed: 3": "2025-12-14 00:00:00",
+      "Unnamed: 4": "2025-12-14 00:00:00",
+      "Unnamed: 5": "Not Started",
+      "Unnamed: 6": "",
+      "Unnamed: 7": ""
+    },
+    {
+      "Unnamed: 0": "Reporting",
+      "Unnamed: 1": "Discount utilization",
+      "Unnamed: 2": "Grid view with filter",
+      "Unnamed: 3": "2025-12-14 00:00:00",
+      "Unnamed: 4": "2025-12-14 00:00:00",
+      "Unnamed: 5": "Not Started",
+      "Unnamed: 6": "",
+      "Unnamed: 7": ""
+    },
+    {
+      "Unnamed: 0": "Reporting",
+      "Unnamed: 1": "Top diners",
+      "Unnamed: 2": "Grid view with filter",
+      "Unnamed: 3": "2025-12-14 00:00:00",
+      "Unnamed: 4": "2025-12-14 00:00:00",
+      "Unnamed: 5": "Not Started",
+      "Unnamed: 6": "",
+      "Unnamed: 7": ""
+    },
+    {
+      "Unnamed: 0": "Reporting",
+      "Unnamed: 1": "Remittance ",
+      "Unnamed: 2": "Screen for remittance received from passbook, and balance outstanding for specific dining and Store",
+      "Unnamed: 3": "2025-12-14 00:00:00",
+      "Unnamed: 4": "2025-12-14 00:00:00",
+      "Unnamed: 5": "Not Started",
+      "Unnamed: 6": "",
+      "Unnamed: 7": ""
+    },
+    {
+      "Unnamed: 0": "Reporting",
+      "Unnamed: 1": "Export Reports",
+      "Unnamed: 2": "Downloadable CSV/Excel ",
+      "Unnamed: 3": "2025-12-14 00:00:00",
+      "Unnamed: 4": "2025-12-14 00:00:00",
+      "Unnamed: 5": "Not Started",
+      "Unnamed: 6": "",
+      "Unnamed: 7": ""
+    },
+    {
+      "Unnamed: 0": "Module",
+      "Unnamed: 1": "Screen",
+      "Unnamed: 2": "Feature",
+      "Unnamed: 3": "Start",
+      "Unnamed: 4": "End",
+      "Unnamed: 5": "Status",
+      "Unnamed: 6": "Developer Comments ",
+      "Unnamed: 7": "Client Comments"
+    },
+    {
+      "Unnamed: 0": "User & Merchant Mgmt",
+      "Unnamed: 1": "User/Customer CRUD",
+      "Unnamed: 2": "Add/edit/delete users",
+      "Unnamed: 3": "2025-12-14 00:00:00",
+      "Unnamed: 4": "2025-12-14 00:00:00",
+      "Unnamed: 5": "Not Started",
+      "Unnamed: 6": "",
+      "Unnamed: 7": ""
+    },
+    {
+      "Unnamed: 0": "User & Merchant Mgmt",
+      "Unnamed: 1": "Merchant CRUD",
+      "Unnamed: 2": "Add/edit/delete Merchant Assign roles (admin, merchant, customer)",
+      "Unnamed: 3": "2025-12-14 00:00:00",
+      "Unnamed: 4": "2025-12-14 00:00:00",
+      "Unnamed: 5": "Not Started",
+      "Unnamed: 6": "",
+      "Unnamed: 7": ""
+    },
+    {
+      "Unnamed: 0": "User & Merchant Mgmt",
+      "Unnamed: 1": "Restaurants CRUD",
+      "Unnamed: 2": "Add/edit/delete Restaurants ",
+      "Unnamed: 3": "2025-12-14 00:00:00",
+      "Unnamed: 4": "2025-12-14 00:00:00",
+      "Unnamed: 5": "Not Started",
+      "Unnamed: 6": "",
+      "Unnamed: 7": ""
+    },
+    {
+      "Unnamed: 0": "User & Merchant Mgmt",
+      "Unnamed: 1": "Store CRUD",
+      "Unnamed: 2": "Add/edit/delete Store ",
+      "Unnamed: 3": "2025-12-14 00:00:00",
+      "Unnamed: 4": "2025-12-14 00:00:00",
+      "Unnamed: 5": "Not Started",
+      "Unnamed: 6": "",
+      "Unnamed: 7": ""
+    },
+    {
+      "Unnamed: 0": "Merchant / Store Review",
+      "Unnamed: 1": "Listing",
+      "Unnamed: 2": "Pending for approval and rejected",
+      "Unnamed: 3": "2025-12-14 00:00:00",
+      "Unnamed: 4": "2025-12-14 00:00:00",
+      "Unnamed: 5": "Not Started",
+      "Unnamed: 6": "",
+      "Unnamed: 7": ""
+    },
+    {
+      "Unnamed: 0": "Merchant / Store Review",
+      "Unnamed: 1": "Details of Merchant / Store",
+      "Unnamed: 2": "",
+      "Unnamed: 3": "2025-12-14 00:00:00",
+      "Unnamed: 4": "2025-12-14 00:00:00",
+      "Unnamed: 5": "Not Started",
+      "Unnamed: 6": "",
+      "Unnamed: 7": ""
+    },
+    {
+      "Unnamed: 0": "KYC (Store and Restaurant) Review",
+      "Unnamed: 1": "Listing",
+      "Unnamed: 2": "This will be manual check of business registration number (BRN), address proof, contract copy",
+      "Unnamed: 3": "2025-12-14 00:00:00",
+      "Unnamed: 4": "2025-12-14 00:00:00",
+      "Unnamed: 5": "Not Started",
+      "Unnamed: 6": "",
+      "Unnamed: 7": ""
+    },
+    {
+      "Unnamed: 0": "KYC (Store and Restaurant) Review",
+      "Unnamed: 1": "Details",
+      "Unnamed: 2": "Grid view with filter view uploaded images",
+      "Unnamed: 3": "2025-12-14 00:00:00",
+      "Unnamed: 4": "2025-12-14 00:00:00",
+      "Unnamed: 5": "Not Started",
+      "Unnamed: 6": "",
+      "Unnamed: 7": ""
+    },
+    {
+      "Unnamed: 0": "Corporate Codes",
+      "Unnamed: 1": "Promo Code Management",
+      "Unnamed: 2": "Generate bulk codes",
+      "Unnamed: 3": "2025-12-14 00:00:00",
+      "Unnamed: 4": "2025-12-14 00:00:00",
+      "Unnamed: 5": "Not Started",
+      "Unnamed: 6": "",
+      "Unnamed: 7": ""
+    },
+    {
+      "Unnamed: 0": "Corporate Codes",
+      "Unnamed: 1": "Assign to corporates",
+      "Unnamed: 2": "",
+      "Unnamed: 3": "2025-12-14 00:00:00",
+      "Unnamed: 4": "2025-12-14 00:00:00",
+      "Unnamed: 5": "Not Started",
+      "Unnamed: 6": "",
+      "Unnamed: 7": ""
+    },
+    {
+      "Unnamed: 0": "Corporate Codes",
+      "Unnamed: 1": "Define usage limits/expiry",
+      "Unnamed: 2": "",
+      "Unnamed: 3": "2025-12-14 00:00:00",
+      "Unnamed: 4": "2025-12-14 00:00:00",
+      "Unnamed: 5": "Not Started",
+      "Unnamed: 6": "",
+      "Unnamed: 7": ""
+    },
+    {
+      "Unnamed: 0": "Corporate Codes",
+      "Unnamed: 1": "Track redemption history",
+      "Unnamed: 2": "",
+      "Unnamed: 3": "2025-12-14 00:00:00",
+      "Unnamed: 4": "2025-12-14 00:00:00",
+      "Unnamed: 5": "Not Started",
+      "Unnamed: 6": "",
+      "Unnamed: 7": ""
+    },
+    {
+      "Unnamed: 0": "Corporate Codes",
+      "Unnamed: 1": "Conditional offer ",
+      "Unnamed: 2": "Best for you, like 1 year complete, Birthday, Anniversary, Location wise",
+      "Unnamed: 3": "2025-12-14 00:00:00",
+      "Unnamed: 4": "2025-12-14 00:00:00",
+      "Unnamed: 5": "Not Started",
+      "Unnamed: 6": "",
+      "Unnamed: 7": ""
+    },
+    {
+      "Unnamed: 0": "Corporate Codes",
+      "Unnamed: 1": "Enable/disable offer",
+      "Unnamed: 2": "",
+      "Unnamed: 3": "2025-12-14 00:00:00",
+      "Unnamed: 4": "2025-12-14 00:00:00",
+      "Unnamed: 5": "Not Started",
+      "Unnamed: 6": "",
+      "Unnamed: 7": ""
+    },
+    {
+      "Unnamed: 0": "Bank Offer",
+      "Unnamed: 1": "Bank Offers",
+      "Unnamed: 2": "Configure eligible banks/cards; Define offer rules (min spend, cashback %, expiry); Enable/disable stacking",
+      "Unnamed: 3": "2025-12-14 00:00:00",
+      "Unnamed: 4": "2025-12-14 00:00:00",
+      "Unnamed: 5": "Not Started",
+      "Unnamed: 6": "",
+      "Unnamed: 7": ""
+    },
+    {
+      "Unnamed: 0": "Bank Offer",
+      "Unnamed: 1": "Define offer rules",
+      "Unnamed: 2": "Min spend, cashback %, Expiry etc.",
+      "Unnamed: 3": "2025-12-14 00:00:00",
+      "Unnamed: 4": "2025-12-14 00:00:00",
+      "Unnamed: 5": "Not Started",
+      "Unnamed: 6": "",
+      "Unnamed: 7": ""
+    },
+    {
+      "Unnamed: 0": "Bank Offer",
+      "Unnamed: 1": "Apply offer",
+      "Unnamed: 2": "Grid view with filter",
+      "Unnamed: 3": "2025-12-14 00:00:00",
+      "Unnamed: 4": "2025-12-14 00:00:00",
+      "Unnamed: 5": "Not Started",
+      "Unnamed: 6": "",
+      "Unnamed: 7": ""
+    },
+    {
+      "Unnamed: 0": "Bank Offer",
+      "Unnamed: 1": "",
+      "Unnamed: 2": "Enable on all restaurants/stores, or specific restaurants/stores (should be able to bulk select all)",
+      "Unnamed: 3": "2025-12-14 00:00:00",
+      "Unnamed: 4": "2025-12-14 00:00:00",
+      "Unnamed: 5": "Not Started",
+      "Unnamed: 6": "",
+      "Unnamed: 7": ""
+    },
+    {
+      "Unnamed: 0": "Bank Offer",
+      "Unnamed: 1": "Define Card offer rules",
+      "Unnamed: 2": "Rules to be apply as per card number BRD will provide",
+      "Unnamed: 3": "2025-12-14 00:00:00",
+      "Unnamed: 4": "2025-12-14 00:00:00",
+      "Unnamed: 5": "Not Started",
+      "Unnamed: 6": "",
+      "Unnamed: 7": ""
+    },
+    {
+      "Unnamed: 0": "Bank Offer",
+      "Unnamed: 1": "Add Rules",
+      "Unnamed: 2": "Add edit and update rules (Type of checks required so BRD can manage it)",
+      "Unnamed: 3": "2025-12-14 00:00:00",
+      "Unnamed: 4": "2025-12-14 00:00:00",
+      "Unnamed: 5": "Not Started",
+      "Unnamed: 6": "",
+      "Unnamed: 7": ""
+    },
+    {
+      "Unnamed: 0": "Bank Offer",
+      "Unnamed: 1": "Enable/disable offer",
+      "Unnamed: 2": "",
+      "Unnamed: 3": "2025-12-14 00:00:00",
+      "Unnamed: 4": "2025-12-14 00:00:00",
+      "Unnamed: 5": "Not Started",
+      "Unnamed: 6": "",
+      "Unnamed: 7": ""
+    },
+    {
+      "Unnamed: 0": "Bank Offer",
+      "Unnamed: 1": "multiple use offer",
+      "Unnamed: 2": "first visit - xx discount, second visit - yy discount, third visit - abc free item .. in case of discount(% or flat) - discount to be integrated in payment journey, and in case of free item - item to be directly provided by restaurant (no validation app side - will just show that this is , say 5th visit, and accordingly will show the customer that he can get a free item). The visit number and associated offer can be configured by restaurant or admin or both. ",
+      "Unnamed: 3": "2025-12-14 00:00:00",
+      "Unnamed: 4": "2025-12-14 00:00:00",
+      "Unnamed: 5": "Not Started",
+      "Unnamed: 6": "",
+      "Unnamed: 7": ""
+    },
+    {
+      "Unnamed: 0": "Analytics & Reporting",
+      "Unnamed: 1": "Reports Dashboard",
+      "Unnamed: 2": "Generate/export total 4 reports ",
+      "Unnamed: 3": "2025-12-14 00:00:00",
+      "Unnamed: 4": "2025-12-14 00:00:00",
+      "Unnamed: 5": "Not Started",
+      "Unnamed: 6": "",
+      "Unnamed: 7": ""
+    },
+    {
+      "Unnamed: 0": "Analytics & Reporting",
+      "Unnamed: 1": "Revenue",
+      "Unnamed: 2": "Grid view with filter",
+      "Unnamed: 3": "2025-12-14 00:00:00",
+      "Unnamed: 4": "2025-12-14 00:00:00",
+      "Unnamed: 5": "Not Started",
+      "Unnamed: 6": "",
+      "Unnamed: 7": ""
+    },
+    {
+      "Unnamed: 0": "Analytics & Reporting",
+      "Unnamed: 1": "Bookings",
+      "Unnamed: 2": "Grid view with filter",
+      "Unnamed: 3": "2025-12-14 00:00:00",
+      "Unnamed: 4": "2025-12-14 00:00:00",
+      "Unnamed: 5": "Not Started",
+      "Unnamed: 6": "",
+      "Unnamed: 7": ""
+    },
+    {
+      "Unnamed: 0": "Analytics & Reporting",
+      "Unnamed: 1": "Discount usage",
+      "Unnamed: 2": "Grid view with filter",
+      "Unnamed: 3": "2025-12-14 00:00:00",
+      "Unnamed: 4": "2025-12-14 00:00:00",
+      "Unnamed: 5": "Not Started",
+      "Unnamed: 6": "",
+      "Unnamed: 7": ""
+    },
+    {
+      "Unnamed: 0": "Analytics & Reporting",
+      "Unnamed: 1": "Membership growth",
+      "Unnamed: 2": "Grid view with filter",
+      "Unnamed: 3": "2025-12-14 00:00:00",
+      "Unnamed: 4": "2025-12-14 00:00:00",
+      "Unnamed: 5": "Not Started",
+      "Unnamed: 6": "",
+      "Unnamed: 7": ""
+    },
+    {
+      "Unnamed: 0": "Analytics & Reporting",
+      "Unnamed: 1": "Export Reports",
+      "Unnamed: 2": "Downloadable CSV/Excel ",
+      "Unnamed: 3": "2025-12-14 00:00:00",
+      "Unnamed: 4": "2025-12-14 00:00:00",
+      "Unnamed: 5": "Not Started",
+      "Unnamed: 6": "",
+      "Unnamed: 7": ""
+    },
+    {
+      "Unnamed: 0": "Mobile App (Customer)",
+      "Unnamed: 1": "45 screens",
+      "Unnamed: 2": "",
+      "Unnamed: 3": "2025-12-14 00:00:00",
+      "Unnamed: 4": "2025-12-14 00:00:00",
+      "Unnamed: 5": "Not Started",
+      "Unnamed: 6": "",
+      "Unnamed: 7": ""
+    },
+    {
+      "Unnamed: 0": "Merchant Portal",
+      "Unnamed: 1": "35 screens",
+      "Unnamed: 2": "",
+      "Unnamed: 3": "2025-12-14 00:00:00",
+      "Unnamed: 4": "2025-12-14 00:00:00",
+      "Unnamed: 5": "Not Started",
+      "Unnamed: 6": "",
+      "Unnamed: 7": ""
+    },
+    {
+      "Unnamed: 0": "Superadmin Portal",
+      "Unnamed: 1": "40 screens",
+      "Unnamed: 2": "",
+      "Unnamed: 3": "2025-12-14 00:00:00",
+      "Unnamed: 4": "2025-12-14 00:00:00",
+      "Unnamed: 5": "Not Started",
+      "Unnamed: 6": "",
+      "Unnamed: 7": ""
+    }
+  ]
+}
